@@ -42,7 +42,7 @@ const Header = () => {
             src={logo}
             alt="CashPro"
             /* drop-shadow सफेद रंग का ताकि लोगो के किनारों पर रोशनी दिखे */
-            className="relative z-10 h-20 lg:h-12 w-auto object-contain drop-shadow-[0_0_8px_rgba(255,255,255,0.6)] group-hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.9)] transition-all"
+            className="relative z-10 h-12 lg:h-15 w-auto object-contain drop-shadow-[0_0_8px_rgba(255,255,255,0.6)] group-hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.9)] transition-all"
           />
         </Link>
 
